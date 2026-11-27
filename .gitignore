@@ -17,10 +17,13 @@ ENV/
 *.csv
 *.json
 *.log
+*.xml
 !archeology_report.json # Ensure other JSONs are ignored, but keep the scanner config
+
 # === IDE & OS ===
 # Local environment settings
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+.ruff_cache/
